@@ -1,0 +1,10 @@
+{
+  "benchmark/data/table_catalog.json": "6dddaf44f9e2053acd895ed6162376a39e1b296e097358cee2895095b2b6fa7c",
+  "benchmark/data/reviews/operator_templates.json": "c2ec45047f64eb887079e9b7bb55c09361b108be86fb452fb65a5b5608acf60f",
+  "benchmark/data/reviews/semantic_labels.csv": "d54d4de2c902c672a34a42dcd273367e949a6fe45254829b8c8ff83025f3f915",
+  "benchmark/data/reviews/reviews.csv": "f15fccc5b76493dda0fb070cef516a88347aad775eb919022b7ccd4eb4409127",
+  "benchmark/data/pubmed/operator_templates.json": "0e25590c731215fbd69c8d0a877d00b78be8f3971e1476ffabe5ac1b0dee07f4",
+  "benchmark/data/pubmed/semantic_labels.csv": "c42cb3a9d92d208562d795a9465f6e8080ab26e50cbf9047216821b29a3417aa",
+  "benchmark/data/pubmed/articles.csv": "37441934080fe93cc4af496c0f798f194c218a37de2d0826e4aa6a5d5fbb71c8",
+  "src/palimpzest/semmv/reuse/two_sided.py": "7d7c6d6e8175e72627df6ed215cfc06c37f29fa5ea86edea3d500f2f2a610453"
+}
