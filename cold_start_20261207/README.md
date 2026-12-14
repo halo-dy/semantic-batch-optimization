@@ -23,3 +23,6 @@ python run_round.py --semviews-root /path/to/lotus-semviews-main --semmv-root /p
 可用 `--tables reviews` 和 `--seeds 0` 做快速检查。生成目录中 `direct/per_table.csv` 的 `dynamic`、`semmv_style` 分别是不额外补查 B、SemMV 对照；`scheme_c/per_table.csv` 的 `C_marginal` 是方案 C。默认会检查数据和双向扫描代码的摘要；若有可确认的等效文件（例如换行格式不同），可用 `--allow-input-drift` 继续，但应注明输入与归档不完全相同。
 
 原始入口保留在 `experiments/results/semmv_cold_start_long_batch_20261207/replay.py` 和 `experiments/results/semmv_cold_start_scheme_c_20261207/replay_c.py`。唯一对历史源码的可移植性修改是将 SemMV 位置改为环境变量；数值方法和默认随机种子不改。
+
+
+可选改进版（不改变此页记录的原始实验）：[无路由多视图 + 每查询至多 200 行定向复查](TARGETED_AUDIT.md)。

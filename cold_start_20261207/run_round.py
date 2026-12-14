@@ -23,8 +23,8 @@ def main():
     semviews=a.semviews_root.resolve()
     semmv=a.semmv_root.resolve()
     out=a.output.resolve()
-    if not (semviews/'src/semviews/catalog.py').is_file():
-        p.error('Expected a local SemViews checkout with src/semviews/catalog.py')
+    if not any((semviews/'src/semviews'/p).is_file() for p in ('catalog.py','catalog/__init__.py')):
+        p.error('Expected a local SemViews checkout with src/semviews/catalog')
     checks=json.loads((ROOT/'inputs.sha256.json').read_text(encoding='utf8'))
     for name,digest in checks.items():
         path=semmv/name
